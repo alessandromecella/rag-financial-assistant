@@ -1,0 +1,12 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+logs/
+evaluation/results/
+.huggingface/
+.DS_Store
+Thumbs.db
